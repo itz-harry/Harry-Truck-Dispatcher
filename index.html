@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal truck dispatch services for owner-operators. Find better loads, negotiate rates, and get 1-on-1 support across the United States." />
+  <meta name="theme-color" content="#0b1f33" />
+  <title>Harry | Independent Truck Dispatcher</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Harry Independent Self-Dispatcher (48 States Coverage)</span>
+      <span><span class="highlight">No Forced Dispatch</span> • Direct Broker Negotiation • Personal 1-on-1 Service</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Harry Dispatch home">
+        <span class="brand-badge">H</span>
+        <span>Harry Dispatch</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="service.html" class="nav-link">Services</a></li>
+          <li><a href="equipment.html" class="nav-link">Equipment</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="contact.html" class="nav-link">Contact &amp; Setup</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Work With Harry</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow eyebrow-dark">Independent Self-Dispatcher</span>
+          <h1>Hi, I'm Harry — Your Personal <span>Truck Dispatcher</span></h1>
+          <p class="hero-subtitle">
+            No big agency, no call-center runaround. I work 1-on-1 with owner-operators to find top-paying loads, negotiate hard with brokers, and handle the paperwork so you can focus on driving and earning.
+          </p>
+          <div class="hero-cta-row">
+            <a href="contact.html" class="btn btn-primary">Get Dispatched Today</a>
+            <a href="services.html" class="btn btn-outline">See What I Handle</a>
+          </div>
+          <div class="hero-trust-row">
+            <span>&#10003; 100% No Forced Dispatch</span>
+            <span>&#10003; Direct 1-on-1 With Harry</span>
+            <span>&#10003; Same-Day Setup</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Dispatch service highlights">
+          <h3>Why Drivers Work Directly With Me</h3>
+          <div class="stat-grid">
+            <div class="stat-box">
+              <strong>1-on-1</strong>
+              <span>Personal Attention</span>
+            </div>
+            <div class="stat-box">
+              <strong>48 States</strong>
+              <span>US Freight Lanes</span>
+            </div>
+            <div class="stat-box">
+              <strong>5%–8%</strong>
+              <span>Per-Load Fee</span>
+            </div>
+            <div class="stat-box">
+              <strong>24/7</strong>
+              <span>Dispatch Support</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Personal Dispatch Advantage</span>
+          <h2>Why Choose a Self-Dispatcher Over a Big Agency?</h2>
+          <p>Every load is booked under your own MC authority and paid directly to you or your factoring company.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Personal Rate Negotiation</h3>
+            <p>I call brokers directly and negotiate higher linehaul and detention pay instead of accepting the first posted rate.</p>
+          </article>
+          <article class="card">
+            <h3>Less Paperwork Headache</h3>
+            <p>I help with carrier packets, broker credit checks, rate confirmations, and organizing BOL/POD documents for your factor.</p>
+          </article>
+          <article class="card">
+            <h3>You Stay in Control</h3>
+            <p>No forced dispatch ever. I send the best load options with RPM and lane details, and you decide whether to take each load.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="calc-panel">
+          <div class="calc-grid">
+            <div>
+              <span class="eyebrow eyebrow-dark">Quick Calculator</span>
+              <h2>Weekly Take-Home Estimator</h2>
+              <p class="muted-light">Estimate your weekly net earnings after dispatch fees and fuel or road expenses.</p>
+              <div class="form-group">
+                <label for="homeWeeklyGross">Weekly Gross Revenue ($)</label>
+                <input type="number" id="homeWeeklyGross" class="form-control" value="7500" min="0" step="100" inputmode="decimal" />
+              </div>
+              <div class="form-group">
+                <label for="homeDispatchPct">Dispatch Fee (%)</label>
+                <select id="homeDispatchPct" class="form-control">
+                  <option value="5">Multi-Truck Rate — 5%</option>
+                  <option value="6" selected>Standard Owner-Operator — 6%</option>
+                  <option value="8">Specialized / Hotshot — 8%</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="homeWeeklyExpense">Fuel &amp; Road Expenses ($)</label>
+                <input type="number" id="homeWeeklyExpense" class="form-control" value="2200" min="0" step="50" inputmode="decimal" />
+              </div>
+            </div>
+            <div class="calc-result-box" aria-live="polite">
+              <h3>Estimated Weekly Summary</h3>
+              <div class="calc-metric">
+                <span>Weekly Gross</span>
+                <strong id="outHomeGross">$7,500</strong>
+              </div>
+              <div class="calc-metric">
+                <span>Harry's Dispatch Fee</span>
+                <strong id="outHomeFee">$450</strong>
+              </div>
+              <div class="calc-metric">
+                <span>Estimated Net Take-Home</span>
+                <strong id="outHomeNet" class="net-highlight">$4,850</strong>
+              </div>
+              <a href="pricing.html" class="btn btn-primary full-width">View Full Pricing</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Simple Process</span>
+          <h2>How I Get Your Truck Loaded in 4 Steps</h2>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <span class="step-number">01</span>
+            <h3>Send Documents</h3>
+            <p>Share your MC Authority, W-9, insurance COI, and signed dispatch agreement.</p>
+          </article>
+          <article class="card">
+            <span class="step-number">02</span>
+            <h3>Share Preferences</h3>
+            <p>Tell me your trailer type, preferred states, minimum RPM, and home-time goals.</p>
+          </article>
+          <article class="card">
+            <span class="step-number">03</span>
+            <h3>Approve Your Load</h3>
+            <p>I search, vet brokers, and negotiate rates. You approve before I book.</p>
+          </article>
+          <article class="card">
+            <span class="step-number">04</span>
+            <h3>Deliver &amp; Get Paid</h3>
+            <p>You haul the load while I handle check-calls, detention, and factoring packets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="Harry Dispatch home">
+            <span class="brand-badge">H</span>
+            <span>Harry Dispatch</span>
+          </a>
+          <p class="footer-desc">Independent self-dispatcher working 1-on-1 with owner-operators to maximize rate per mile and keep wheels moving.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <div class="footer-title">Pages</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="equipment.html">Equipment</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact &amp; Setup</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Equipment options">
+          <div class="footer-title">Equipment</div>
+          <ul class="footer-links">
+            <li><a href="equipment.html">Dry Van</a></li>
+            <li><a href="equipment.html">Flatbed &amp; Step Deck</a></li>
+            <li><a href="equipment.html">Hotshot &amp; Box Truck</a></li>
+          </ul>
+        </nav>
+        <div>
+          <div class="footer-title">Contact Harry</div>
+          <ul class="footer-links">
+            <li>Phone: Currently not available</li>
+            <li>Email: <a href="mailto:hary081519@gmail.com">hary081519@gmail.com</a></li>
+            <li>Availability: 24/7 Dispatch Support</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Harry — Independent Truck Dispatcher</span>
+        <span>No Forced Dispatch • Direct Personal Service</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="appToast" role="status" aria-live="polite"></div>
+</body>
+</html>
