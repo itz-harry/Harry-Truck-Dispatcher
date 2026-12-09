@@ -51,7 +51,8 @@
         <div class="card">
           <h2>Carrier Setup Form</h2>
           <p class="muted" style="margin-bottom: 20px;">Enter your MC/DOT and equipment details below.</p>
-          <form id="carrierOnboardingForm" novalidate>
+          <form action="https://api.web3forms.com/submit" method="POST" id="carrierOnboardingForm" novalidate>
+            <input type="hidden" name="access_key" value="f0645341-e395-4e9c-b8b5-1e065c9fb8d1">
             <div class="form-group">
               <label for="carrierContact">Your Full Name <span aria-hidden="true">*</span></label>
               <input type="text" id="carrierContact" class="form-control" placeholder="Driver / Owner Name" autocomplete="name" maxlength="80" required />
